@@ -1,0 +1,69 @@
+<!doctype html>
+<html class="dark" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <title>ASCEND</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="ASCEND" />
+    <link rel="manifest" href="/manifest.json" crossorigin="use-credentials" />
+    <link rel="icon" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icon-180.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root, .dark, [data-theme="light"], [data-theme="dark"] {
+        --font-sans: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+        --background: #0a0a0a;
+        --foreground: #f2efe9;
+        --card: #121212;
+        --card-foreground: #f2efe9;
+        --popover: #141414;
+        --popover-foreground: #f2efe9;
+        --primary: #f2efe9;
+        --primary-foreground: #0a0a0a;
+        --secondary: #1b1b1b;
+        --secondary-foreground: #f2efe9;
+        --muted: #1c1c1c;
+        --muted-foreground: #8d8880;
+        --accent: #222120;
+        --accent-foreground: #f2efe9;
+        --border: #262524;
+        --input: #1c1c1c;
+        --ring: #c9b48a;
+        --destructive: #d0745f;
+        --chart-1: #c9b48a;
+        --chart-2: #8d8880;
+        --chart-3: #6f8f86;
+        --chart-4: #a7755c;
+        --chart-5: #5f6f8f;
+        --radius-md: 2px;
+        --radius-lg: 4px;
+        color-scheme: dark;
+      }
+      html, body { background: #0a0a0a; color: #f2efe9; }
+      body { -webkit-font-smoothing: antialiased; padding-bottom: env(safe-area-inset-bottom); }
+      .lux-display { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 400; letter-spacing: -0.01em; }
+      .lux-eyebrow { font-size: 10.5px; letter-spacing: 0.22em; text-transform: uppercase; color: #8d8880; font-weight: 500; }
+      .lux-gold { color: #c9b48a; }
+      .lux-hair { border-color: #262524; }
+      .lux-tile { background: #121212; border: 1px solid #262524; }
+      .lux-wordmark { font-weight: 600; letter-spacing: 0.42em; text-transform: uppercase; font-size: 13px; }
+      button, [role="tab"] { -webkit-tap-highlight-color: transparent; }
+      @media (max-width: 640px) { .timer-dock { bottom: 62px !important; } .overlay-open .timer-dock { bottom: 0 !important; } }
+      input[type="time"]::-webkit-calendar-picker-indicator { filter: invert(0.8); }
+    </style>
+  </head>
+  <body class="bg-background text-foreground">
+    <div id="root"></div>
+    <script>
+      // Chrome offers to install the app; keep the offer for the Install button on the Body tab.
+      window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); window.__install = e; window.dispatchEvent(new Event("bulk-installable")); });
+    </script>
+    <script type="module" src="/app.tsx"></script>
+  </body>
+</html>

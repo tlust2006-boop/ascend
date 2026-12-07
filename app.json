@@ -1,0 +1,5 @@
+{
+  "name": "ascend",
+  "tables": ["program", "lifts", "sessions", "sets", "meals", "foods", "sleep", "weights", "settings", "recipes", "weeks", "plan_meals", "grocery", "chat", "insights", "supplements", "supp_log", "progress", "calendar", "stock", "accounts", "push"],
+  "schedule": 60
+}
